@@ -13,17 +13,28 @@
 
 # ![About Me](/assets/about.png) About Me
 
-<p>
- <img align="right" width="280" height="250" src="https://user-images.githubusercontent.com/74038190/212898774-0a96dc1d-c908-4ce8-9dd7-a71aab6e1c2b.gif" alt="Coding gif" />
-  
- 👋  Hi, I'm **Thinh** — an AI Engineer in Ho Chi Minh City, building LLM, RAG and agentic systems at HPT Vietnam's AI Center of Excellence.<br/><br/>
- 🚀  I turn messy business workflows into AI products that actually ship. Three reached production in my first year, and two of them won prizes in HPT's enterprise AI competition.<br/><br/>
- 🏗️  On the data side, I'm building enterprise data warehouses on Microsoft Fabric — the reliable foundation that makes AI useful in production.<br/><br/>
- 🌱  Always learning, and happy to share what I learn along the way.<br/><br/>
- 🌐  Portfolio: [vophuthinh.com](https://vophuthinh.com)<br/><br/>
- 📧  Reach me at [vophuthinhcm@gmail.com](mailto:vophuthinhcm@gmail.com).
+<table>
+<tr>
+<td valign="top">
 
-</p>
+👋  Hi, I'm **Thinh**, an AI Engineer in Ho Chi Minh City, building LLM, RAG and agentic systems at HPT Vietnam's AI Center of Excellence.
+
+🚀  I turn messy business workflows into AI products that actually ship. Three reached production in my first year, and two of them won prizes in HPT's enterprise AI competition.
+
+🏗️  On the data side, I'm building enterprise data warehouses on Microsoft Fabric, the reliable foundation that makes AI useful in production.
+
+🌱  Always learning, and happy to share what I learn along the way.
+
+🌐  Portfolio: [vophuthinh.com](https://vophuthinh.com)
+
+📧  Reach me at [vophuthinhcm@gmail.com](mailto:vophuthinhcm@gmail.com).
+
+</td>
+<td width="280" valign="middle">
+<img width="280" src="https://user-images.githubusercontent.com/74038190/212898774-0a96dc1d-c908-4ce8-9dd7-a71aab6e1c2b.gif" alt="Coding gif" />
+</td>
+</tr>
+</table>
 
 <br>
 <br>
