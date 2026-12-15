@@ -12,10 +12,11 @@
 <p>
  <img align="right" width="280" height="250" src="https://user-images.githubusercontent.com/74038190/212898774-0a96dc1d-c908-4ce8-9dd7-a71aab6e1c2b.gif" alt="Coding gif" />
   
- ✌️  I'm passionate about programming and love sharing knowledge.<br/><br/>
- ❤️  Writing code and exploring new technologies brings me joy.<br/><br/>
- 📧  Feel free to reach out to me anytime at vophuthinhcm@gmail.com.<br/><br/>
- 💬  Ask me anything [here](https://web.facebook.com/vox.phus.thijnh/), I'm here to help!.
+ 👋  Hi, I'm **Thinh** — an AI Engineer in Ho Chi Minh City, building LLM, RAG and agentic systems at HPT Vietnam's AI Center of Excellence.<br/><br/>
+ 🚀  I turn messy business workflows into AI products that actually ship. Three reached production in my first year, and two of them won prizes in HPT's enterprise AI competition.<br/><br/>
+ 🌱  Always learning, and happy to share what I learn along the way.<br/><br/>
+ 🌐  Portfolio: [vophuthinh.com](https://vophuthinh.com)<br/><br/>
+ 📧  Reach me at [vophuthinhcm@gmail.com](mailto:vophuthinhcm@gmail.com), or ask me anything on [Facebook](https://web.facebook.com/vox.phus.thijnh/).
 
 </p>
 
@@ -28,7 +29,7 @@
   <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fvophuthinh%2Fvophuthinh&label=VISITORS&labelColor=%23000&countColor=%230A0209" />
 </div>
 <p align="center">
- <a href="https://vophuthinh.name.vn/" target="blank">
+ <a href="https://vophuthinh.com/" target="blank">
   <img src="https://img.shields.io/badge/Website-DC143C?style=for-the-badge&logo=medium&logoColor=white" alt="vophuthinh" />
  </a>
  <a href="https://linkedin.com/in/vophuthinh" target="_blank">
