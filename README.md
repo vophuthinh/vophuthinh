@@ -13,9 +13,7 @@
 
 # ![About Me](/assets/about.png) About Me
 
-<table>
-<tr>
-<td valign="top">
+<img align="right" width="280" src="https://user-images.githubusercontent.com/74038190/212898774-0a96dc1d-c908-4ce8-9dd7-a71aab6e1c2b.gif" alt="Coding gif" />
 
 👋  Hi, I'm **Thinh**, an AI Engineer in Ho Chi Minh City, building LLM, RAG and agentic systems at HPT Vietnam's AI Center of Excellence.
 
@@ -29,12 +27,7 @@
 
 📧  Reach me at [vophuthinhcm@gmail.com](mailto:vophuthinhcm@gmail.com).
 
-</td>
-<td width="280" valign="middle">
-<img width="280" src="https://user-images.githubusercontent.com/74038190/212898774-0a96dc1d-c908-4ce8-9dd7-a71aab6e1c2b.gif" alt="Coding gif" />
-</td>
-</tr>
-</table>
+<br clear="right"/>
 
 <br>
 <br>
