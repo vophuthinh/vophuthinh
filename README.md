@@ -125,7 +125,12 @@
 </div>
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
 
-![Vo Phu Thinh Graph](https://ghchart.rshah.org/7F3FBF/vophuthinh)
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vophuthinh&theme=radical" width="49%" alt="GitHub Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vophuthinh&theme=radical" width="49%" alt="Productive Time"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vophuthinh&theme=radical" width="49%" alt="Most Commit Language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vophuthinh&theme=radical" width="49%" alt="Repos per Language"/>
+</p>
 
 <br>
 <hr>
