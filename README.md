@@ -16,7 +16,7 @@
  🚀  I turn messy business workflows into AI products that actually ship. Three reached production in my first year, and two of them won prizes in HPT's enterprise AI competition.<br/><br/>
  🌱  Always learning, and happy to share what I learn along the way.<br/><br/>
  🌐  Portfolio: [vophuthinh.com](https://vophuthinh.com)<br/><br/>
- 📧  Reach me at [vophuthinhcm@gmail.com](mailto:vophuthinhcm@gmail.com), or ask me anything on [Facebook](https://web.facebook.com/vox.phus.thijnh/).
+ 📧  Reach me at [vophuthinhcm@gmail.com](mailto:vophuthinhcm@gmail.com).
 
 </p>
 
