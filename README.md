@@ -117,45 +117,23 @@
 
 <div align=center>
   <a href="https://github.com/vophuthinh">
-    <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=vophuthinh&theme=github-dark-blue&hide_border=true">
-<source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=vophuthinh&theme=default&hide_border=true">
-<img alt="GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=vophuthinh&theme=github-dark-blue&hide_border=true"/>
-</picture>
+    <img alt="GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=vophuthinh&theme=radical&border=7F3FBF&hide_border=false"/>
   </a>
     <br>
   <a href="https://github.com/vophuthinh">
-    <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vophuthinh&theme=github_dark">
-<source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vophuthinh&theme=github">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vophuthinh&theme=github_dark" alt="Vo Phu Thinh GitHub Contribution"/>
-</picture>
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vophuthinh&theme=radical" alt="Vo Phu Thinh GitHub Contribution"/>
   </a>
 </a>
 </div>
+
 ---
 
+
 <p align="center">
-  <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vophuthinh&theme=github_dark">
-<source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vophuthinh&theme=github">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vophuthinh&theme=github_dark" width="49%" alt="GitHub Stats"/>
-</picture>
-  <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vophuthinh&theme=github_dark">
-<source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vophuthinh&theme=github">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vophuthinh&theme=github_dark" width="49%" alt="Productive Time"/>
-</picture>
-  <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vophuthinh&theme=github_dark">
-<source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vophuthinh&theme=github">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vophuthinh&theme=github_dark" width="49%" alt="Most Commit Language"/>
-</picture>
-  <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vophuthinh&theme=github_dark">
-<source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vophuthinh&theme=github">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vophuthinh&theme=github_dark" width="49%" alt="Repos per Language"/>
-</picture>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vophuthinh&theme=radical" width="49%" alt="GitHub Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vophuthinh&theme=radical" width="49%" alt="Productive Time"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vophuthinh&theme=radical" width="49%" alt="Most Commit Language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vophuthinh&theme=radical" width="49%" alt="Repos per Language"/>
 </p>
 
 <br>
