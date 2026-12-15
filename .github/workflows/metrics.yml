@@ -1,0 +1,53 @@
+name: Metrics
+
+on:
+  schedule:
+    - cron: '0 20 * * *'
+  workflow_dispatch:
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dark
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: vophuthinh
+          template: classic
+          base: header, activity, community, repositories
+          base_indepth: yes
+          filename: github-metrics.svg
+          config_timezone: Asia/Ho_Chi_Minh
+          config_padding: 0, 8 + 11%
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_indepth: yes
+          plugin_habits: yes
+          plugin_habits_days: 365
+          plugin_habits_charts: yes
+          plugin_lines: yes
+          extras_css: |
+            h1, h2, h3, .field, .field *, text { color: #c9d1d9 !important; fill: #c9d1d9 !important; }
+      - name: Light
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: vophuthinh
+          template: classic
+          base: header, activity, community, repositories
+          base_indepth: yes
+          filename: github-metrics-light.svg
+          config_timezone: Asia/Ho_Chi_Minh
+          config_padding: 0, 8 + 11%
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_indepth: yes
+          plugin_habits: yes
+          plugin_habits_days: 365
+          plugin_habits_charts: yes
+          plugin_lines: yes
