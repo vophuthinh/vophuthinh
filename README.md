@@ -5,7 +5,7 @@
 
 <div align="center">
 
-![AI Engineer](https://img.shields.io/badge/AI_Engineer-7F3FBF?style=for-the-badge) ![LLM](https://img.shields.io/badge/LLM-DC244C?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-0B7285?style=for-the-badge) ![AI Agents](https://img.shields.io/badge/AI_Agents-412991?style=for-the-badge) ![MLOps](https://img.shields.io/badge/MLOps-0194E2?style=for-the-badge)
+![AI Engineer](https://img.shields.io/badge/AI_Engineer-7F3FBF?style=for-the-badge) ![LLM](https://img.shields.io/badge/LLM-DC244C?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-0B7285?style=for-the-badge) ![AI Agents](https://img.shields.io/badge/AI_Agents-412991?style=for-the-badge) ![Data Engineer](https://img.shields.io/badge/Data_Engineer-0194E2?style=for-the-badge) ![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=for-the-badge&logo=microsoft&logoColor=white)
 
 </div>
 
@@ -18,6 +18,7 @@
   
  👋  Hi, I'm **Thinh** — an AI Engineer in Ho Chi Minh City, building LLM, RAG and agentic systems at HPT Vietnam's AI Center of Excellence.<br/><br/>
  🚀  I turn messy business workflows into AI products that actually ship. Three reached production in my first year, and two of them won prizes in HPT's enterprise AI competition.<br/><br/>
+ 🏗️  On the data side, I'm building enterprise data warehouses on Microsoft Fabric — the reliable foundation that makes AI useful in production.<br/><br/>
  🌱  Always learning, and happy to share what I learn along the way.<br/><br/>
  🌐  Portfolio: [vophuthinh.com](https://vophuthinh.com)<br/><br/>
  📧  Reach me at [vophuthinhcm@gmail.com](mailto:vophuthinhcm@gmail.com).
