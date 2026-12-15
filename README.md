@@ -92,6 +92,14 @@
 
 </p>
 
+# ![Skill](/assets/technology.png) Certifications
+
+<p align="center">
+  <a href="https://www.credly.com/badges/e9df4ef4-fe8a-47a1-91e8-d62aa762f92d/public_url" target="_blank">
+    <img src="assets/frontier-transformation-engineer.png" width="150" alt="Microsoft Frontier Transformation Engineer (Titan)"/>
+  </a>
+</p>
+
 # ![Skill](/assets/development-stats.png) Development Stats
 <!--START_SECTION:waka-->
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-10.04%20million%20lines%20of%20code-blue?style=flat)
