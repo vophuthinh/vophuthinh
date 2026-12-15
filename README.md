@@ -3,7 +3,11 @@
   <img src="assets/vophuthinh.svg" width="1200" alt="vophuthinh"/>
 </a>
 
-<p align="center"><b>AI / ML Engineer</b> · LLM &amp; Agentic AI · RAG · MLOps</p>
+<p align="center">
+
+![AI Engineer](https://img.shields.io/badge/AI_Engineer-7F3FBF?style=for-the-badge) ![LLM](https://img.shields.io/badge/LLM-DC244C?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-0B7285?style=for-the-badge) ![AI Agents](https://img.shields.io/badge/AI_Agents-412991?style=for-the-badge) ![MLOps](https://img.shields.io/badge/MLOps-0194E2?style=for-the-badge)
+
+</p>
 
 <!-- About Section -->
 
