@@ -119,17 +119,37 @@
    <a href="https://github.com/vophuthinh"><img alt="vophuthinh" src ="https://github-readme-streak-stats.herokuapp.com/?user=vophuthinh&theme=radical&border=7F3FBF&hide_border=false"></a>
     <br>
   <a href="https://github.com/vophuthinh">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vophuthinh&theme=radical" alt="Vo Phu Thinh GitHub Contribution"/>
+    <picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vophuthinh&theme=github_dark">
+<source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vophuthinh&theme=github">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vophuthinh&theme=github_dark" alt="Vo Phu Thinh GitHub Contribution"/>
+</picture>
   </a>
 </a>
 </div>
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vophuthinh&theme=radical" width="49%" alt="GitHub Stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vophuthinh&theme=radical" width="49%" alt="Productive Time"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vophuthinh&theme=radical" width="49%" alt="Most Commit Language"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vophuthinh&theme=radical" width="49%" alt="Repos per Language"/>
+  <picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vophuthinh&theme=github_dark">
+<source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vophuthinh&theme=github">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vophuthinh&theme=github_dark" width="49%" alt="GitHub Stats"/>
+</picture>
+  <picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vophuthinh&theme=github_dark">
+<source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vophuthinh&theme=github">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vophuthinh&theme=github_dark" width="49%" alt="Productive Time"/>
+</picture>
+  <picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vophuthinh&theme=github_dark">
+<source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vophuthinh&theme=github">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vophuthinh&theme=github_dark" width="49%" alt="Most Commit Language"/>
+</picture>
+  <picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vophuthinh&theme=github_dark">
+<source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vophuthinh&theme=github">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vophuthinh&theme=github_dark" width="49%" alt="Repos per Language"/>
+</picture>
 </p>
 
 <br>
