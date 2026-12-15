@@ -116,7 +116,13 @@
 # ![Skill](/assets/stats.png) GitHub Stats
 
 <div align=center>
-   <a href="https://github.com/vophuthinh"><img alt="vophuthinh" src ="https://github-readme-streak-stats.herokuapp.com/?user=vophuthinh&theme=radical&border=7F3FBF&hide_border=false"></a>
+  <a href="https://github.com/vophuthinh">
+    <picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=vophuthinh&theme=github-dark-blue&hide_border=true">
+<source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=vophuthinh&theme=default&hide_border=true">
+<img alt="GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=vophuthinh&theme=github-dark-blue&hide_border=true"/>
+</picture>
+  </a>
     <br>
   <a href="https://github.com/vophuthinh">
     <picture>
@@ -127,7 +133,7 @@
   </a>
 </a>
 </div>
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
+---
 
 <p align="center">
   <picture>
@@ -157,7 +163,7 @@
 
 ![snake gif](https://github.com/vophuthinh/vophuthinh/blob/output/github-contribution-grid-snake-dark.svg)
 <br>
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
+---
 <br>
 
 
