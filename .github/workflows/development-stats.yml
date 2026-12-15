@@ -22,6 +22,7 @@ jobs:
           SHOW_LANGUAGE_PER_REPO: "False"
           SHOW_EDITORS: "False"
           SHOW_PROFILE_VIEWS: "False"
+          SHOW_AI_CODE_TIME: "False"
           SHOW_AI_CODING: "False"
           SHOW_LINES_OF_CODE: "True"
           SYMBOL_VERSION: "2"
