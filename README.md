@@ -94,11 +94,19 @@
 
 # ![Skill](/assets/technology.png) Certifications
 
-<p align="center">
+<div align="center">
   <a href="https://www.credly.com/badges/e9df4ef4-fe8a-47a1-91e8-d62aa762f92d/public_url" target="_blank">
-    <img src="assets/frontier-transformation-engineer.png" width="150" alt="Microsoft Frontier Transformation Engineer (Titan)"/>
+    <img src="assets/frontier-transformation-engineer.png" width="200" alt="Microsoft Frontier Transformation Engineer (Titan)"/>
   </a>
-</p>
+  <br/>
+  <b>Frontier Transformation Engineer · Titan</b>
+  <br/>
+  <sub>Issued by Microsoft</sub>
+  <br/><br/>
+  <a href="https://www.credly.com/badges/e9df4ef4-fe8a-47a1-91e8-d62aa762f92d/public_url" target="_blank">
+    <img src="https://img.shields.io/badge/Verify_on-Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Verify on Credly"/>
+  </a>
+</div>
 
 # ![Skill](/assets/development-stats.png) Development Stats
 <!--START_SECTION:waka-->
