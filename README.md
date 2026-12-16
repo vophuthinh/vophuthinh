@@ -183,6 +183,10 @@ Sunday                   213 commits         ⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀�
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vophuthinh&theme=radical" width="49%" alt="Productive Time"/>
 </p>
 
+<div align="center">
+  <img src="github-metrics.svg" width="480" alt="GitHub metrics"/>
+</div>
+
 <br>
 <hr>
 
