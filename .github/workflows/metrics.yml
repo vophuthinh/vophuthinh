@@ -19,14 +19,13 @@ jobs:
           user: vophuthinh
           template: classic
           base: header, activity, community, repositories
-          base_indepth: yes
           filename: github-metrics.svg
           config_timezone: Asia/Ho_Chi_Minh
           config_padding: 0, 8 + 11%
           plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
+          plugin_isocalendar_duration: half-year
           plugin_languages: yes
           plugin_languages_sections: most-used
-          plugin_languages_indepth: yes
+          plugin_languages_limit: 8
           extras_css: |
             h1, h2, h3, .field, .field *, text { color: #c9d1d9 !important; fill: #c9d1d9 !important; }
